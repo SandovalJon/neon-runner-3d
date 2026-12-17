@@ -465,7 +465,10 @@
       /* ================================================================
          CONSTRUCCIÓN DEL JUEGO (una escena Babylon completa)
          ================================================================ */
-      var LANES = [-2.3, 0, 2.3];
+      /* Orden de carriles según la pantalla: con la cámara mirando hacia -z,
+         el +x de Babylon se ve a la izquierda, así que el carril 0 (izquierda
+         en pantalla) lleva x positivo y el carril 2 (derecha) x negativo. */
+      var LANES = [2.3, 0, -2.3];
       var SPAWN_Z = -135, DESPAWN_Z = 14;
 
       function buildGame(engine, simple) {
